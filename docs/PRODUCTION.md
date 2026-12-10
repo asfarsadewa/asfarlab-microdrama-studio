@@ -71,6 +71,10 @@ Threads are the series' open questions. Each thread in `series.yaml` has an act 
 
 ## The episode lifecycle
 
+The diagram shows every step, gate and paid call, and the move for each problem that review can find.
+
+![How an episode is made](media/production-flow.svg)
+
 1. Outline proposal. The writer adds an outline entry with `status: proposal`: a logline and thread beats.
 2. Treatment. The writer develops the entry: questions, beats, scenes and the knowledge ledger.
 3. Story review. The writer runs the story-reviewer agent on the treatment. The writer fixes its blockers.

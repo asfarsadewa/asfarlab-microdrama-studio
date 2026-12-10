@@ -30,6 +30,8 @@ To work on your own series, make `series/<id>/` with the same files as the sampl
 
 ## The production flow
 
+![How an episode is made: seven phases across three lanes (the owner's gates, the free studio, the paid providers), the take loop with its judge and retries, and what to do when review finds a problem](docs/media/production-flow.svg)
+
 1. Story. Write the premise, the threads and the season outline. Develop each episode as a treatment. The owner approves it.
 2. Library. Generate a reference sheet for each character costume, location and plot object. A person approves each sheet.
 3. Script. Write the episode as clips and shots in `episode.yaml`. Run `studio lint` and a fake run. The owner locks the script.
