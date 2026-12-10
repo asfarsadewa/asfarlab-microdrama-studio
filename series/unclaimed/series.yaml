@@ -1,0 +1,120 @@
+# The sample series. It ships with the toolkit as the reference: read it, lint it, run it with --fake.
+# It has no approved reference sheets, so only a --fake run works. A real run needs sheets (docs/PRODUCTION.md).
+id: unclaimed
+title: Unclaimed
+premise: >-
+  Present-day harbour city. Nell Varga runs the night counter of the lost-property office at a tram depot.
+  One rainy night the last tram's driver hands in a red suitcase that nobody claimed. The tag on it is in
+  Nell's own handwriting, with a date one week away. Each episode, one unclaimed thing tells her about a
+  week she has not lived yet. Quiet mystery with a slow-burn friendship.
+dialogue_language: en
+subtitle_languages: [id, zh]   # delivery default; override per run with --subs
+style: >-
+  Contemporary streaming-drama look: naturalistic light, wet night streets, sodium and fluorescent
+  practicals, deep teal shadows and warm amber interiors, subtle film grain, shallow depth of field, 35mm.
+  Real textures: scuffed linoleum, enamel tram-depot signs, rain on glass, worn paper tags.
+cinematography: >-
+  Polished drama finish: the leads are lit softly and flatteringly with a gentle rim light. Dialogue is
+  covered in over-the-shoulder shots and close-ups that hold on reactions a beat longer than feels safe.
+  Reveals get a slow push-in. Movement is smooth and motivated; handheld only for chaos. Faces stay
+  readable in a vertical frame: eyes in the upper third, no tiny figures in dialogue.
+# Feeling -> shot grammar. A shot names one with `recipe:`. What the shot sets itself wins.
+recipes:
+  dread:
+    feeling: something is wrong and nobody has said it yet
+    size: mcu
+    angle: eye
+    move: push-in
+    lens: tele
+    speed: slow
+    note: low key, the face half in shadow; hold a beat after the line
+  reveal:
+    feeling: the audience learns the thing at the same moment as the character
+    size: cu
+    move: push-in
+    lens: portrait
+    speed: slow
+    note: start on the reaction, let the object come into focus second
+  intimacy:
+    feeling: two people closer than they expected to be
+    size: ots
+    angle: eye
+    move: static
+    lens: tele
+    note: shoulder soft in the foreground, the other face sharp; warm practical light
+  arrival:
+    feeling: someone new enters the story
+    size: ws
+    move: follow
+    lens: normal
+    note: follow from behind, then the camera settles as the place reveals itself
+  small-in-the-world:
+    feeling: alone and outmatched
+    size: ews
+    angle: high
+    move: pull-out
+    lens: wide
+    speed: slow
+    note: the figure small in the lower third, the place pressing in
+  cliffhanger:
+    feeling: the question lands on a face
+    size: cu
+    move: push-in
+    lens: tele
+    speed: measured
+    note: end tight on the face that knows; cut on the inhale, before the answer
+  # Beauty recipes: a shot naming one counts as the lead's beauty shot (lint counts them, see `beauty:` below).
+  glow:
+    feeling: she is lovely and the moment lets us look
+    size: mcu
+    angle: eye
+    move: orbit
+    lens: portrait
+    speed: slow
+    note: backlit by a motivated lamp, rim light on hair and cheek, face turned three-quarters into the light, soft foreground bokeh; hold a beat
+    beauty: true
+  hero:
+    feeling: he is striking; the frame admires him
+    size: ms
+    angle: low
+    move: push-in
+    lens: tele
+    speed: slow
+    note: side light shaping the jaw and shoulders, rain catching the light behind him, wind in the coat; clean background
+    beauty: true
+casting: >-
+  Cast like a top streaming drama: the leads are strikingly good-looking, with carefully styled hair and
+  skin, even when tired and rain-wet. Elders are handsome for their age and carry authority.
+end_card: ["To be continued", "Unclaimed"]
+format:
+  aspect_ratio: "9:16"
+  episode_seconds: [60, 90]
+  clip_seconds: [2, 45]
+  hook_seconds: 5
+  draft_resolution: 720p
+  final_resolution: 1080p
+  max_words_per_second: 2.6
+models:   # the defaults from studio/schema.py, written out so you can see them
+  image: openai:gpt-image-2.6-sunburst   # "openai:<model>" calls OpenAI; any other value is a fal endpoint
+  video: alibaba/happy-wan/reference-to-video
+  judge: gemini-3.5-flash
+  tts: gemini-3.8-flash-tts
+qc:
+  keyframe_min_score: 4.0
+  clip_min_score: 3.5
+  max_attempts: 3
+budget:
+  per_episode_usd: 10.0
+archive:
+  bucket: ""   # set a Cloudflare R2 bucket name to back up renders/ after each real run
+threads:
+  - {id: case, question: "Who packed the red case, and why does it carry Nell's name?", opens_act: 1, pays_off_act: 2}
+  - {id: friday, question: "What happens to Nell next Friday?", opens_act: 1, pays_off_act: 2}
+  - {id: tags, question: "Why does every unclaimed thing find its way to Nell's counter?", opens_act: 1, every_episode: true, cue: tag}
+# Off until the owner sets `set_by`. Read docs/PRODUCTION.md, "The delegate rule", before you suggest it.
+delegate:
+  set_by: ""
+  may_accept_held: false
+beauty:
+  leads: [nell, jonah]
+  from_episode: 1

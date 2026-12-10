@@ -1,0 +1,97 @@
+# Season outline: what each episode must do, agreed before anyone scripts it.
+#
+# Owner: the owner (the showrunner). Writers, human or agent, propose entries with status: proposal.
+# Only the owner sets status: approved. `studio lint` checks this file against the scripts.
+#
+# Sample series: episode 1 ships approved as the worked example of a full treatment. Episodes 2 and 3
+# are proposals: a logline and thread beats, waiting for development.
+
+acts:
+  - title: "The Case"
+    episodes: [1, 12]
+    ends: Nell opens the red case on the Friday it names, and finds her own week inside it.
+  - title: "The Owner"
+    episodes: [13, 30]
+    ends: Nell meets the person who has been handing in her things.
+
+episodes:
+  - number: 1
+    title: Tag 41
+    status: approved   # sample series: ships approved as the worked example
+    logline: On a rainy night the last tram's driver hands in a red case nobody claimed, and its tag is in Nell's own handwriting.
+    question_in: (pilot) none yet; the hook must plant the first one, "what did he carry in out of the rain?"
+    question_out: Who packed a case with Nell's name on it, and why does it play her mother's song?
+    feeling: a pleasant chill, curiosity about Jonah, and the need to know what is inside
+    threads:
+      - {thread: case, beat: open, note: "the red case arrives from the last tram; the tag is in her handwriting"}
+      - {thread: friday, beat: open, note: "the tag says FRI 14; Nell says aloud that it is next Friday"}
+      - {thread: tags, beat: open, note: "the tag is the first unclaimed thing with her name"}
+    cliffhanger: Alone, Nell lifts the case, and inside it a music box plays her mother's song.
+    beats:
+      hook: "0-4 s: rain on the depot window; a big man in a tram uniform pushes through the door with a cherry-red case. Works muted: the red case in the grey rain."
+      reorient: "4-14 s: he crosses the office and sets the case on Nell's counter. Jonah: the last tram, nobody claimed it."
+      turn: "14-38 s: the tag reads NELL VARGA, FRI 14, in her own capitals. Nell says it aloud: her handwriting, a case she has never owned, and a date next week."
+      escalate: "38-52 s: Jonah leaves for his tram; on the platform he looks back at her lit window. She watches him go, alone with the case."
+      cliffhanger: "52-68 s: silence. She lifts the case off the counter; a music box starts inside it. Nell: that is her mother's song. Cut to black."
+    scenes:
+      - id: c01
+        place: lost-property
+        transition_in: cut
+        want: Jonah wants to hand in the case and get back to his tram; Nell wants a quiet end to her shift.
+        turn: The case lands on her counter, and he will not say where it was sitting.
+        value: routine → curiosity
+        reveal: the last tram brought in a red case nobody claimed
+        signature: the cherry-red case in Jonah's hand against the grey rain at the door
+        shows: [red-case-from-last-tram]
+      - id: c02
+        place: lost-property
+        transition_in: continuous
+        want: Nell wants the case to belong to someone else; Jonah wants to know what she will do.
+        turn: She reads her own handwriting on the tag and says the date aloud.
+        value: amusement → unease
+        reveal: the tag is in Nell's handwriting and names next Friday
+        signature: the manila tag in close-up, NELL VARGA and FRI 14 in big black capitals
+        viewer_knows: the viewer saw Jonah bring the case in from the last tram (c01)
+        shows: [tag-in-nells-hand, date-is-next-friday]
+        learns: {jonah: [tag-in-nells-hand], nell: [date-is-next-friday]}
+        relies_on: [red-case-from-last-tram]
+      - id: c03
+        place: depot-platform
+        transition_in: j-cut
+        want: Jonah wants to leave it behind; Nell wants him to stay a minute longer.
+        turn: He looks back at her window, and she is already watching.
+        value: unease → warmth
+        reveal: Jonah cares what happens to her
+        signature: Jonah under the sodium lamp, rain in the light, the lit office window behind him
+        shows: [jonah-looks-back]
+      - id: c04
+        place: lost-property
+        transition_in: cut
+        want: Nell wants to put the case on a shelf and forget it.
+        turn: The case plays her mother's song when she lifts it.
+        value: warmth → dread
+        reveal: whoever packed the case knows her mother's song
+        signature: Nell's face lit by the green lamp, the red case in her hands, eyes wide
+        viewer_knows: the tag names her (c02); she says aloud that the song is her mother's
+        shows: [case-plays-mothers-song]
+        relies_on: [tag-in-nells-hand]
+    revisions:
+      - "r1 (writer): treatment from the logline. The tag carries the clue in big letters, and Nell says the date aloud. The case never opens in this episode."
+      - "r2 (owner): approved. Keep the music box inside the case; the opening is episode 12."
+
+  - number: 2
+    title: Friday Minus Six
+    status: proposal
+    logline: Nell tries to log the case with the depot supervisor, Agnes, who finds an older entry in the ledger in Nell's handwriting.
+    question_in: Who packed a case with Nell's name, and why does it know her mother's song?
+    threads:
+      - {thread: case, beat: advance, note: "Agnes finds a ledger entry for the same red case, dated ten years ago"}
+      - {thread: tags, beat: advance, note: "a second tag with her name, on a child's umbrella"}
+
+  - number: 3
+    title: The Umbrella
+    status: proposal
+    logline: Jonah brings back a child's umbrella from the same tram seat, and Nell remembers losing it at seven.
+    threads:
+      - {thread: friday, beat: advance, note: "the umbrella's tag reads FRI 14 too"}
+      - {thread: tags, beat: advance}

@@ -1,0 +1,14 @@
+id: nell
+name: Nell Varga
+role: night clerk of the tram depot's lost-property office
+age: 29
+look: >-
+  slight woman, oval face, dark straight eyebrows, large grey eyes, a small mole under the left eye,
+  chin-length black hair with a blunt fringe, short nails, no jewellery except a plain steel wristwatch
+wardrobe:
+  counter: navy depot cardigan over a white collared shirt, a laminated staff lanyard, dark grey trousers
+  coat: long mustard-yellow raincoat over the counter clothes, hood down
+# sheets: {counter: cast/sheets/nell-counter.png}   # set by a person after `studio sheet character nell --wardrobe counter`
+voice:
+  provider: model
+  style: quiet, precise, dry humour; slows down when she is scared

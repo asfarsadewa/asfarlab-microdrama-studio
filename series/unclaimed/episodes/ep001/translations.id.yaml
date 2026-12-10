@@ -1,0 +1,12 @@
+# Indonesian subtitles for ep001. Machine-style draft shipped with the sample: no translator has reviewed it.
+language: id
+status: machine-draft
+lines:
+  c01/s02/1: {source: "Last tram. Nobody claimed it.", text: "Trem terakhir. Tak ada yang mengambilnya."}
+  c01/s03/1: {source: "Where was it?", text: "Di mana tadi?"}
+  c01/s03/2: {source: "Back seat. Right behind me.", text: "Kursi belakang. Tepat di belakangku."}
+  c02/s01/1: {source: "Read the tag.", text: "Baca labelnya."}
+  c02/s03/1: {source: "That's my handwriting.", text: "Itu tulisan tanganku."}
+  c02/s04/1: {source: "Then it's yours.", text: "Berarti ini milikmu."}
+  c02/s05/1: {source: "I've never owned a red case. And Friday the fourteenth is next week.", text: "Aku tak pernah punya koper merah. Dan Jumat tanggal empat belas itu minggu depan."}
+  c04/s04/1: {source: "That's my mother's song.", text: "Itu lagu ibuku."}

@@ -1,0 +1,12 @@
+# Chinese subtitles for ep001. Machine-style draft shipped with the sample: no translator has reviewed it.
+language: zh
+status: machine-draft
+lines:
+  c01/s02/1: {source: "Last tram. Nobody claimed it.", text: "末班电车上的。没人认领。"}
+  c01/s03/1: {source: "Where was it?", text: "在哪儿找到的？"}
+  c01/s03/2: {source: "Back seat. Right behind me.", text: "最后一排。就在我身后。"}
+  c02/s01/1: {source: "Read the tag.", text: "看看标签。"}
+  c02/s03/1: {source: "That's my handwriting.", text: "这是我的字迹。"}
+  c02/s04/1: {source: "Then it's yours.", text: "那就是你的。"}
+  c02/s05/1: {source: "I've never owned a red case. And Friday the fourteenth is next week.", text: "我从来没有红色的箱子。而且十四号星期五就是下周。"}
+  c04/s04/1: {source: "That's my mother's song.", text: "这是我妈妈的歌。"}

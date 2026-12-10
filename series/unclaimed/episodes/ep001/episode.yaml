@@ -1,0 +1,269 @@
+# ep001 of the sample series. Written to docs/PRODUCTION.md: every plot point said aloud once; one silent
+# idea (the case is heavier than it should be, and then it plays); the case never opens or changes state;
+# the arrival is a long take; keyframes on the openers, the tag, and one beauty frame per lead.
+# The dialogue is English. A real series has the lines checked by a native speaker before delivery.
+number: 1
+title: Tag 41
+status: locked
+locked_by: 'sample series, ships locked so the fake run works'
+language_review: ""   # sample series: no native speaker has reviewed these lines, so `studio ready` lists it
+logline: "On a rainy night the last tram's driver hands in a red case nobody claimed, and its tag is in Nell's own handwriting."
+hook: "Rain on the depot window; Jonah pushes through the door with a cherry-red case and carries it to Nell's counter."
+cliffhanger: "Alone, Nell lifts the case and a music box starts to play inside it: \"That's my mother's song.\""
+threads:
+  - {thread: case, beat: open, note: "the red case arrives from the last tram; the tag is in her handwriting"}
+  - {thread: friday, beat: open, note: "the tag says FRI 14; Nell says aloud that it is next Friday"}
+  - {thread: tags, beat: open, note: "the tag is the first unclaimed thing with her name"}
+clips:
+  - id: c01
+    location: lost-property
+    transition_in: cut
+    flow: oner   # the arrival: one move from the door to the counter, so the case stays one case
+    time_of_day: night, heavy rain, near midnight
+    wardrobe: {jonah: uniform, nell: counter}
+    sound: rain on the window, the door's spring hinge, wet boots on linoleum, the fluorescent hum
+    light: one green-shaded desk lamp on the counter, warm; a cold fluorescent tube overhead; grey rain light at the door
+    palette: {main: teal shadow and grey rain, secondary: lamp amber, accent: the cherry-red case}
+    shots:
+      - id: s01
+        seconds: 4
+        size: ws
+        angle: eye
+        move: follow
+        speed: measured
+        lens: normal
+        camera: from inside the office facing the door; rain streaks the glass behind him
+        action: The door swings open and Jonah steps in out of the rain, rain on his shoulders and cap, a cherry-red hard-shell suitcase in his right hand.
+        characters: [jonah]
+        props: [red-case]
+        keyframe: true
+        keyframe_moment: >-
+          Night, a narrow lost-property office: the glass door just swung open, a tall broad-shouldered man in a
+          dark green tram-driver jacket with brass buttons stepping in out of heavy rain, a cabin-size cherry-red
+          hard-shell suitcase in his right hand with a large manila luggage tag on its handle; metal shelves of
+          tagged umbrellas and coats on one side, a green-shaded desk lamp glowing on a long wooden counter.
+        keyframe_notes: ONE single unbroken frame. The red case is the brightest colour in frame.
+      - id: s02
+        seconds: 5
+        size: ms
+        angle: eye
+        move: follow
+        speed: measured
+        lens: normal
+        camera: the camera drifts back ahead of him as he crosses the office between the shelves
+        action: Jonah crosses the office between the shelves toward the counter, the red case swinging at his side, and speaks before he gets there.
+        characters: [jonah]
+        lines:
+          - who: jonah
+            text: "Last tram. Nobody claimed it."
+            delivery: easy, a little tired
+            to: [nell]
+      - id: s03
+        seconds: 5
+        size: ots
+        angle: eye
+        move: track
+        speed: slow
+        lens: tele
+        move_to: over Jonah's shoulder onto Nell behind the counter, the red case between them under the lamp
+        camera: the camera settles behind Jonah's shoulder as he sets the case down
+        action: Jonah sets the red case on the counter under the lamp. Nell looks up from her logbook at it, then at him.
+        characters: [jonah, nell]
+        lines:
+          - who: nell
+            text: "Where was it?"
+            delivery: dry, not yet interested
+            to: [jonah]
+          - who: jonah
+            text: "Back seat. Right behind me."
+            delivery: a shade too light
+            to: [nell]
+
+  - id: c02
+    location: lost-property
+    transition_in: continuous   # the same moment: opens on c01's last frame
+    flow: cuts
+    time_of_day: night, heavy rain, near midnight
+    wardrobe: {jonah: uniform, nell: counter}
+    sound: rain, the fluorescent hum; very quiet between the lines
+    light: the green-shaded desk lamp low on the counter, warm on their faces from below; fluorescent cold above
+    palette: {main: teal shadow, secondary: lamp amber, accent: the manila tag and the red case}
+    shots:
+      - id: s01
+        seconds: 4
+        size: ots
+        angle: eye
+        move: static
+        lens: tele
+        camera: reverse angle, over Nell's shoulder onto Jonah; the red case soft in the foreground carries the cut
+        action: Jonah nods at the manila tag tied to the case handle.
+        characters: [jonah, nell]
+        lines:
+          - who: jonah
+            text: "Read the tag."
+            delivery: quiet, watching her
+            to: [nell]
+      - id: s02
+        seconds: 4
+        size: insert
+        angle: high
+        move: static
+        lens: tele
+        camera: Nell's eyeline down to the tag; the cut follows her look
+        action: Nell's fingers turn the manila luggage tag on its string to face her. In big black capitals it reads NELL VARGA and FRI 14.
+        characters: [nell]
+        props: [red-case]
+        keyframe: true
+        keyframe_moment: >-
+          Close insert under a warm desk lamp: a woman's fingers with short nails holding a large manila luggage tag
+          flat, tied by white string to the black handle of a cherry-red suitcase; written on the tag in big
+          black capitals, two lines: NELL VARGA and FRI 14.
+        keyframe_notes: ONE single unbroken frame. The writing must be legible at phone size. Only the hand and the tag.
+      - id: s03
+        seconds: 5
+        size: cu
+        recipe: reveal
+        move_to: Nell's eyes as she recognises the writing
+        camera: Nell close, the tag soft in the bottom of frame
+        action: Nell stares at the tag, very still.
+        characters: [nell]
+        lines:
+          - who: nell
+            text: "That's my handwriting."
+            delivery: barely aloud
+            to: [jonah]
+      - id: s04
+        seconds: 5
+        size: mcu
+        angle: eye
+        move: static
+        lens: tele
+        camera: Jonah across the counter, the lamp under his chin; cut on his smile
+        action: Jonah smiles, but his eyes stay on her.
+        characters: [jonah]
+        lines:
+          - who: jonah
+            text: "Then it's yours."
+            delivery: teasing, to cover that he is uneasy
+            to: [nell]
+      - id: s05
+        seconds: 6
+        size: mcu
+        angle: eye
+        move: static
+        lens: portrait
+        camera: Nell, the shelves of tagged coats soft behind her
+        action: Nell lets go of the tag and steps back from the counter.
+        characters: [nell]
+        lines:
+          - who: nell
+            text: "I've never owned a red case. And Friday the fourteenth is next week."
+            delivery: level, each sentence set down; scared under it
+            to: [jonah]
+
+  - id: c03
+    location: depot-platform
+    transition_in: j-cut   # the tram's bell starts under the office picture
+    flow: cuts
+    time_of_day: night, heavy rain, near midnight
+    wardrobe: {jonah: uniform, nell: counter}
+    sound: rain on the iron canopy, the tram's idling hum and its bell, a hiss of wet paving
+    light: one tall sodium lamp, orange, rain shining in its cone; the lit tram windows; the office window glowing green-amber
+    palette: {main: wet black and sodium orange, secondary: tram-window cream, accent: the lit office window}
+    shots:
+      - id: s01
+        seconds: 5
+        recipe: arrival
+        angle: eye
+        speed: measured
+        camera: behind Jonah as he walks out under the canopy toward the lit tram
+        action: Jonah walks out along the wet platform under the iron canopy toward the empty lit tram, his cap back on.
+        characters: [jonah]
+        keyframe: true
+        keyframe_moment: >-
+          Night on a long open tram platform under a rusted iron canopy, heavy rain shining in the cone of one
+          tall sodium lamp; from behind, a tall broad-shouldered man in a dark green tram-driver jacket and peaked
+          cap walking toward an empty cream-and-green tram with its lights on; wet paving reflecting orange.
+        keyframe_notes: ONE single unbroken frame. The place and the light for the whole scene.
+      - id: s02
+        seconds: 5
+        recipe: hero
+        move_to: Jonah's face and shoulders in side light as he looks back over his shoulder
+        camera: under the sodium lamp; rain falling through the light behind him
+        action: Under the sodium lamp Jonah stops and looks back over his shoulder at the office window.
+        characters: [jonah]
+        keyframe: true
+        keyframe_moment: >-
+          Low angle at night: a tall broad-shouldered man with a short neat beard and a thin scar through his right
+          eyebrow, in a dark green tram-driver jacket and peaked cap, stopped under a sodium lamp and looking back
+          over his shoulder; orange side light on his jaw, rain falling bright through the lamp's cone behind him.
+        keyframe_notes: ONE single unbroken frame. Beauty shot of Jonah, matching his sheet. Clean dark background.
+      - id: s03
+        seconds: 5
+        size: mcu
+        angle: eye
+        move: rack-focus
+        speed: slow
+        lens: tele
+        move_to: Nell's face sharp behind the rain-streaked glass, her eyes on him
+        camera: his eyeline; across the platform to the office window; focus pulls from the rain on the glass to her face
+        action: Behind the rain-streaked office window Nell is already watching him. She does not wave.
+        characters: [nell]
+
+  - id: c04
+    location: lost-property
+    transition_in: cut
+    flow: cuts
+    time_of_day: night, heavy rain, after midnight
+    wardrobe: {nell: counter}
+    sound: >-
+      rain and the fluorescent hum; at her hand on the handle every sound drops out for two seconds; then a thin
+      music-box tune from inside the case, slow and a little out of tune
+    light: only the green-shaded desk lamp now, warm and low; the rest of the office falls to dark
+    palette: {main: deep teal dark, secondary: lamp amber, accent: the cherry-red case}
+    shots:
+      - id: s01
+        seconds: 5
+        recipe: glow
+        move_to: Nell's face three-quarters into the lamp light, the red case beside her on the counter
+        camera: a slow arc round her at the counter; the lamp's glow in soft focus in the foreground
+        action: Nell stands alone at the counter beside the red case, the lamp the only light, and looks at it a long moment.
+        characters: [nell]
+        keyframe: true
+        keyframe_moment: >-
+          Night, a dark lost-property office lit only by a green-shaded desk lamp: a slight young woman with a
+          chin-length black bob and fringe, in a navy cardigan over a white collared shirt, standing at a long
+          wooden counter beside a cherry-red suitcase, her face three-quarters into the warm lamp light, rim light
+          on her hair, the lamp's glow soft in the foreground.
+        keyframe_notes: ONE single unbroken frame. Beauty shot of Nell, matching her sheet; the light is the point.
+      - id: s02
+        seconds: 3
+        size: insert
+        angle: eye
+        move: static
+        lens: tele
+        camera: tight on the black handle of the red case, the manila tag hanging still beside it
+        action: Nell's hand closes on the black handle of the red case.
+        characters: [nell]
+        silence: true   # the edit mutes this beat
+      - id: s03
+        seconds: 4
+        size: ms
+        angle: eye
+        move: static
+        lens: normal
+        camera: Nell and the case at the counter, the shelves dark behind
+        action: Nell lifts the red case off the counter. It is heavier than she expects, and inside it a music box begins to play.
+        characters: [nell]
+      - id: s04
+        seconds: 4
+        recipe: cliffhanger
+        move_to: Nell's eyes
+        camera: Nell close, the case held against her
+        action: Nell freezes, holding the case, and listens.
+        characters: [nell]
+        lines:
+          - who: nell
+            text: "That's my mother's song."
+            delivery: a whisper; she knows it at once
+            to: []

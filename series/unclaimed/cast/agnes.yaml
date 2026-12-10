@@ -1,0 +1,12 @@
+id: agnes
+name: Agnes Hale
+role: depot supervisor, thirty years at the depot
+age: 64
+look: >-
+  tall, straight-backed woman, short silver hair, reading glasses on a chain, a long sharp face that
+  rarely smiles
+wardrobe:
+  day: charcoal wool suit, a depot pin on the lapel, flat black shoes
+voice:
+  provider: model
+  style: clipped, formal, never raises her voice
