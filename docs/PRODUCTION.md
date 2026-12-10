@@ -254,6 +254,13 @@ A `continuous` clip opens on the last frame of the previous clip. The studio fee
 
 `j-cut`, `dissolve` and `fade` render the incoming clip 1 second longer, with a quiet lead-in before Shot 1. The transition uses this handle, so the content still lands on time. A clip with a handle must stay at 44 seconds or less.
 
+**Let scenes settle.** Abrupt scene changes lose the viewer: give them a moment to take in one scene before the next begins, above all when the place changes.
+
+- End each scene on a held beat: its last shot holds 1.5 to 2 seconds after the last line or action. Never cut out on the last syllable.
+- Open a new place on a settle: 2 to 3 seconds that say where and when (the place, the light, its sound) before anyone speaks. The establishing or beauty frame goes here.
+- Bridge a change of location with `dissolve`, `fade` or `j-cut` (the new place's sound arriving first, such as a shutter or a phone chime). Use a plain `cut` between places only where the tension needs the jolt, and say why in a comment.
+- Budget these seconds in the beats rather than squeezing the lines.
+
 Across episodes, the first clip of an episode can rhyme with the previous episode's last frame. Reuse the previous cliffhanger keyframe as a reference in that case.
 
 ## Camera grammar
