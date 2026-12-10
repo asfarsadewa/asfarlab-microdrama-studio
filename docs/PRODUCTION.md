@@ -350,6 +350,17 @@ Between scenes, the link is `transition_in`.
 - If there is music, cut on the beat. One beat is 60 divided by the BPM, in seconds.
 - In the hook, nothing important lasts less than a second. The first frame already shows the face or the object.
 
+### Line of sight and earshot
+
+A character who hides, lurks or eavesdrops must be out of the line of sight of every other character in the
+scene. A secret call or a whisper happens out of earshot. An open room hides no one: a pillar beside the table
+is in plain view. Hide people in the dark (an unlit doorway seen against bright day), behind a wall or a closed
+screen, or put them somewhere else. Write the sightline into the shot: who has their back to whom, and what
+stands between them. Then ask: would a smart character really do this here, in front of these people?
+
+The judge does not catch this. It scores the frame, not the logic. A sample production re-rendered four clips
+because a schemer lurked in his father's sight and made a secret call within earshot.
+
 ## Keyframe placement
 
 A keyframe is a still image that the video model starts the shot from. Each take costs money and a judge pass. Keyframes can cost as much as the clips. Spend them where the model cannot do the job alone.
