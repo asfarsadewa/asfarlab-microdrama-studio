@@ -358,6 +358,12 @@ is in plain view. Hide people in the dark (an unlit doorway seen against bright 
 screen, or put them somewhere else. Write the sightline into the shot: who has their back to whom, and what
 stands between them. Then ask: would a smart character really do this here, in front of these people?
 
+Never film the watched character from the hider's position. A rack focus or a push past the hider's shoulder
+makes the hider the camera, and the video model has the watched character look into the lens, straight at the
+hider. Keep them in separate shots joined by a cut: the hider alone in his hiding place, then the others in a
+frame with no hider in it and no eyeline toward him. A continuous transition that opens on the hider's frame
+carries him into the next clip, so open that clip on a cut.
+
 The judge does not catch this. It scores the frame, not the logic. A sample production re-rendered four clips
 because a schemer lurked in his father's sight and made a secret call within earshot.
 
