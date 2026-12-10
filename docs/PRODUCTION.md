@@ -155,6 +155,11 @@ An audience on a phone follows few ideas. A video model holds few objects. Write
   - Avoid reveals that depend on what is inside something.
 - Name props and marks in the action with the same words every time.
 - Extras do not speak. Put a crowd's shout in the action. Only library characters have lines, so the voices stay consistent.
+- Design scenes the model cannot get wrong. A video model is strong at two people face to face in one place, a single on a face, an insert and a phone call. It is weak at anything that depends on where people stand relative to each other: hiding, eavesdropping, reveals that depend on a sightline, someone who enters behind someone else, people who move round each other, and crowd geography.
+  - Use one place per clip, and stage each shot face to face or as a single.
+  - Let information travel by lines, phones, objects and reaction shots.
+  - If the story needs a secret, carry it with a cut or a phone call, not with blocking. A character can ask afterwards. A call can deliver the news while the camera holds the face that hears it. Or the character can stay in plain sight, which is often stronger drama.
+  - If blocking is unavoidable, follow "Line of sight and earshot".
 - Write blocking the camera can see. "Her smile freezes" works. "She remembers her wedding" does not.
 - Keep dialogue at 2.6 words per second or less in each shot.
 - Do not ask for audio from a device in `sound:`. A phone, a TV or a radio makes the video model invent speech. Keep the device silent, or make its words a scripted line.
