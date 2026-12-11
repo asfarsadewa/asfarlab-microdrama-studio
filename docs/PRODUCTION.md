@@ -267,6 +267,12 @@ A `continuous` clip opens on the last frame of the previous clip. The studio fee
 - Share an element across the change: the same object, the same water, a similar size and screen position, or a sound. A close face cut to a wide landscape, or a dark room cut to sunlight, reads as a jolt.
 - Before showing a cut, pull the boundary frames onto one sheet and look for jumps in light, colour, place, wardrobe and objects.
 
+**Sound matches the picture.** The video model makes its own sound from the clip's `sound:` line, and it reaches for the commonest sound of the place. In one production a car leaving a village house, written as "a car engine starting beyond the gate", came out as a motorbike pulling away, because there the commonest engine is a motorbike.
+
+- A sound that tells story (who left or arrived, and how) has its source on screen in the same clip, or it is left out. Do not hang plot on an off-screen sound.
+- Name it so it cannot be mistaken: give the kind and its tells, plus a "no" for the likely mistake ("a heavy car door thudding shut, then a big car engine rolling off on gravel; no motorbike").
+- Frames do not show sound. At the frame check, play each clip with a story sound and check it before showing the cut.
+
 **Pedantic continuity.** Viewers notice small things, such as a stain or a drawing that changes shape between episodes.
 
 - An object the viewer has already seen comes from its approved frame. Make a prop whose sheet is cropped from the frame where it first appeared, list it in `props:` on every later shot that shows it, and describe it in the same words. Never let the model redraw it from text. Props reach only the keyframe, which also makes them the safe way to show a person on a phone screen without drawing that person into the room.
