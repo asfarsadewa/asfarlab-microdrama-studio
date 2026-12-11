@@ -362,6 +362,14 @@ Much of the audience comes partly to look at beautiful things: the leads, the pl
 - Compose for the vertical frame: face in the upper third, negative space of sky or water, a soft foreground.
 - A beauty shot is a good keyframe. Anchor it with `keyframe: true` so the face holds.
 
+**The featured leads get their best.** In Rawa Pening the view counts said it plainly: episodes without the female
+lead front and centre were watched less. Good-looking people's charm is still what the audience comes for. List the
+leads the audience comes for most under `beauty.featured` (from `beauty.featured_from`). Each episode one of them is in
+gives her **her best shots**: at least two beauty shots, one of them keyframed so the face is designed and holds. Put
+her in the best light the scene has, give her the held close-up, and let her be the last image of her scene when the
+story allows. She is front and centre in her scenes, never a shoulder at the frame edge. Lint counts it. When an
+episode's outline leaves her out, find the story reason to bring her in (a cold open, a tag) before writing it.
+
 ### Linking shots
 
 In a `flow: cuts` scene, each cut needs a reason that the eye accepts. Use at least one link. Say which link in the incoming shot's `camera`.

@@ -214,6 +214,15 @@ def _beauty(project: Project, ep: Episode, warn) -> None:
                 not any(lead in sh.characters and sh.recipe in pretty for sh in shots):
             warn("", f"{lead} is on screen but has no beauty shot: give them one shot with a beauty recipe "
                      f"({', '.join(sorted(pretty)) or 'none defined in series.yaml'}); the method, 'Beauty shots'")
+    if ep.number < b.featured_from:
+        return
+    for lead in b.featured:
+        mine = [sh for sh in shots if lead in sh.characters and sh.recipe in pretty]
+        if any(lead in sh.characters for sh in shots) and \
+                (len(mine) < 2 or not any(sh.keyframe for sh in mine)):
+            warn("", f"{lead} is a featured lead: she gets her best shots, at least two beauty shots and one of "
+                     f"them keyframed (has {len(mine)}, {sum(sh.keyframe for sh in mine)} keyframed); "
+                     f"the method, 'Beauty shots'")
 
 
 CLOSE = {"cu", "mcu", "ecu", "ots"}

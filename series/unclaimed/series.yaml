@@ -118,3 +118,5 @@ delegate:
 beauty:
   leads: [nell, jonah]
   from_episode: 1
+  featured: [nell]   # the lead the audience comes for most: two beauty shots per episode, one keyframed
+  featured_from: 2   # ep001 was locked before the rule; it applies from the next episode

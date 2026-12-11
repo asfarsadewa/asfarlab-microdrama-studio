@@ -141,6 +141,10 @@ class Beauty(_Strict):
     beauty recipe, without bending the story."""
     leads: list[str] = Field(default_factory=list)
     from_episode: int = 1
+    # The leads the audience comes for most (in Rawa Pening: the female leads; episodes without her front and centre
+    # were watched less). From `featured_from`, each of these on screen gets her best: two beauty shots, one keyframed.
+    featured: list[str] = Field(default_factory=list)
+    featured_from: int = 1
 
 
 class Shot(_Strict):

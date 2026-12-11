@@ -326,6 +326,46 @@ def test_lint_asks_for_a_beauty_shot_of_each_lead_on_screen(series_dir):
     assert not any("beauty shot" in m for m in msgs)
 
 
+def test_lint_gives_a_featured_lead_her_best_two_beauty_shots_one_keyframed(series_dir):
+    import yaml
+    from studio.lint import lint_episode
+    from studio.project import load
+    sy = series_dir / "series.yaml"
+    s = yaml.safe_load(sy.read_text())
+    s.setdefault("recipes", {})["glow"] = {"feeling": "lovely", "size": "mcu", "beauty": True}
+    s["beauty"] = {"leads": ["arga"], "from_episode": 1, "featured": ["arga"], "featured_from": 1}
+    sy.write_text(yaml.safe_dump(s))
+    path = series_dir / "episodes/ep001/episode.yaml"
+    ep = yaml.safe_load(path.read_text())
+    hers = [sh for c in ep["clips"] for sh in c["shots"] if "arga" in sh.get("characters", [])]
+    hers[0]["recipe"] = "glow"
+    path.write_text(yaml.safe_dump(ep, allow_unicode=True))
+
+    def featured():
+        return [i.message for i in lint_episode(load(series_dir), load(series_dir).episode("ep001"))
+                if "featured lead" in i.message]
+    assert featured() and "has 1" in featured()[0]  # one beauty shot is not her best
+    if len(hers) < 2:  # the fixture may give her only one shot: add a second
+        clip = next(c for c in ep["clips"] if hers[0] in c["shots"])
+        clip["shots"].append({**hers[0], "id": "s99"})
+    else:
+        hers[1]["recipe"] = "glow"
+    for sh in [sh for c in ep["clips"] for sh in c["shots"] if "arga" in sh.get("characters", [])]:
+        sh["keyframe"] = False
+    path.write_text(yaml.safe_dump(ep, allow_unicode=True))
+    assert featured() and "0 keyframed" in featured()[0]  # two, but none designed
+    for sh in [sh for c in ep["clips"] for sh in c["shots"] if sh.get("recipe") == "glow"][:1]:
+        sh["keyframe"], sh["keyframe_moment"] = True, "her face in the best light"
+    path.write_text(yaml.safe_dump(ep, allow_unicode=True))
+    assert not featured()
+    s["beauty"]["featured_from"] = 2  # older episodes are left alone
+    sy.write_text(yaml.safe_dump(s))
+    for sh in [sh for c in ep["clips"] for sh in c["shots"]]:
+        sh["keyframe"] = False
+    path.write_text(yaml.safe_dump(ep, allow_unicode=True))
+    assert not featured()
+
+
 def test_a_oner_keyframes_only_its_opening_frame(tmp_path):
     def oner(ep):
         c = ep["clips"][0]
