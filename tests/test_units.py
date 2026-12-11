@@ -169,6 +169,28 @@ def test_fal_resumes_a_pending_job_instead_of_resubmitting(tmp_path, monkeypatch
     assert sum(1 for c in calls if c[0] == "POST") == 1  # paid once
 
 
+def test_fal_forgets_a_rejected_job_so_the_next_run_resubmits(tmp_path, monkeypatch):
+    from studio.providers import fal
+    from studio.providers.http import HTTPError
+    calls = []
+
+    def fake_request(method, url, body=None, **kw):
+        calls.append((method, url))
+        if method == "POST":
+            return {"request_id": f"r{len(calls)}", "status_url": "s", "response_url": "r", "cancel_url": "c"}
+        if url == "s":
+            return {"status": "COMPLETED"}
+        if sum(1 for c in calls if c[1] == "r") == 1:
+            raise HTTPError(422, '{"detail":[{"type":"content_policy_violation"}]}', "r")
+        return {"video": {"url": "u"}}
+
+    monkeypatch.setattr(fal, "request", fake_request)
+    import pytest
+    with pytest.raises(HTTPError):
+        fal.FalClient(tmp_path / "uploads.json", poll_seconds=0).run("alibaba/happy-wan/reference-to-video", {"p": 1})
+    res, _ = fal.FalClient(tmp_path / "uploads.json", poll_seconds=0).run("alibaba/happy-wan/reference-to-video", {"p": 1})
+    assert res["video"]["url"] == "u" and sum(1 for c in calls if c[0] == "POST") == 2
+
 def test_drawtext_titles_take_any_characters(tmp_path):
     from studio.assemble import _normalise_clip
     src = tmp_path / "src.mp4"

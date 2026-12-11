@@ -7,7 +7,7 @@ import time
 from pathlib import Path
 
 from .base import Result
-from .http import download, fal_key, request
+from .http import HTTPError, download, fal_key, request
 
 QUEUE = "https://queue.fal.run"
 STORAGE = "https://rest.alpha.fal.ai/storage/upload/initiate?storage_type=fal-cdn-v3"
@@ -100,7 +100,12 @@ class FalClient:
                 self._set_pending(key, None)
                 raise TimeoutError(f"{endpoint} request {rid} ({status}) timed out; cancelled")
             time.sleep(self.poll)
-        res = request("GET", sub["response_url"], headers=self._auth)
+        try:
+            res = request("GET", sub["response_url"], headers=self._auth)
+        except HTTPError as e:
+            if e.status == 422:  # the job ended rejected (e.g. content_policy_violation): it is final,
+                self._set_pending(key, None)  # so forget it, or every later run resumes the same refusal
+            raise
         self._set_pending(key, dict(sub, response=res))  # cleared by finish() once the media is on disk
         return res, rid
 
