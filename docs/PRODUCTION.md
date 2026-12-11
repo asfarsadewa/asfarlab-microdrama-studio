@@ -261,6 +261,18 @@ A `continuous` clip opens on the last frame of the previous clip. The studio fee
 - Bridge a change of location with `dissolve`, `fade` or `j-cut` (the new place's sound arriving first, such as a shutter or a phone chime). Use a plain `cut` between places only where the tension needs the jolt, and say why in a comment.
 - Budget these seconds in the beats rather than squeezing the lines.
 
+**Design each boundary as a pair of frames.** The last frame of one scene and the first frame of the next are seen together, so plan them together.
+
+- Light does not jump unless story time does. If the light changes (blue dawn to gold noon), say that time passed, and use a `fade` or a slow dissolve through something neutral such as the sky or the water. Better still, end the first scene on the light turning.
+- Share an element across the change: the same object, the same water, a similar size and screen position, or a sound. A close face cut to a wide landscape, or a dark room cut to sunlight, reads as a jolt.
+- Before showing a cut, pull the boundary frames onto one sheet and look for jumps in light, colour, place, wardrobe and objects.
+
+**Pedantic continuity.** Viewers notice small things, such as a stain or a drawing that changes shape between episodes.
+
+- An object the viewer has already seen comes from its approved frame. Make a prop whose sheet is cropped from the frame where it first appeared, list it in `props:` on every later shot that shows it, and describe it in the same words. Never let the model redraw it from text. Props reach only the keyframe, which also makes them the safe way to show a person on a phone screen without drawing that person into the room.
+- Places keep their neighbours. If a place was shown next to another, say so in the camera text of every shot that could show it, or the model invents something else. Fix a location file only between episodes, never under an approved one, because its hash is in their renders.
+- Within one location across clips, keep the same background anchors in the camera text so a cut back does not jump.
+
 Across episodes, the first clip of an episode can rhyme with the previous episode's last frame. Reuse the previous cliffhanger keyframe as a reference in that case.
 
 ## Camera grammar
